@@ -1,3 +1,3 @@
 package sp_odin__music
 
-eMajorKey :: eNote_Mode_1_Ionian_1
+eMajorKey :: eNote_Root_Mode_1_Ionian

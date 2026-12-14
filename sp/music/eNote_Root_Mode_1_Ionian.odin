@@ -1,6 +1,6 @@
 package sp_odin__music
 
-eNote_Mode_1_Ionian_1 :: enum {
+eNote_Root_Mode_1_Ionian :: enum {
     _C,
     _G,
     _D,
