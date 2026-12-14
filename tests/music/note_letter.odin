@@ -1,4 +1,4 @@
-package sp_music_tests
+package sp_odin__tests__music
 
 import "core:testing"
 
