@@ -1,4 +1,4 @@
-package sp_music
+package sp_odin__music
 
 NoteLetter :: enum {
     F,
