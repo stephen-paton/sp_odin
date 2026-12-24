@@ -11,8 +11,8 @@ _get_Accidental_from_MajorKey :: proc(key: MajorKey) -> Accidental {
         case ._A: fallthrough
         case ._E: fallthrough
         case ._B: fallthrough
-            // accidental already set to correct value
         case ._F:
+            // accidental already set to correct value
         case ._Fs: fallthrough
         case ._Cs:
             accidental = Accidental__s
