@@ -1,4 +1,4 @@
-package sp__music
+package sp_odin__music
 
 Note :: struct {
     letter: Letter,

@@ -1,4 +1,4 @@
-package sp__music
+package sp_odin__music
 
 KeyType :: enum u8 {
     _M,
