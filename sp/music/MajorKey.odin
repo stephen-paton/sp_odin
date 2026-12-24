@@ -1,6 +1,6 @@
 package sp__music
 
-MajorKey :: enum {
+MajorKey :: enum u8 {
     _C,
     _G,
     _D,
