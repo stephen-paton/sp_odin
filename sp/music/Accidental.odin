@@ -1,4 +1,4 @@
-package sp_odin__music
+package sp__music
 
 Accidental :: i8
 
