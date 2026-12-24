@@ -5,5 +5,5 @@ get_minor_key :: proc(key: MinorKey) -> Key {
     letter := _get_Letter_from(key)
     accidental := _get_Accidental_from(key)
 
-    return { type, letter, accidental }
+    return { type = type, letter = letter, accidental = accidental }
 }
