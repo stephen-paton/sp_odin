@@ -1,6 +1,6 @@
 package sp_odin__music
 
-Letter :: enum {
+Letter :: enum u8 {
     _F,
     _C,
     _G,
