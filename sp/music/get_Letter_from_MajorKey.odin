@@ -1,7 +1,7 @@
 package sp__music
 
 @(private)
-_get_Letter_from_MajorKey :: proc(key: MajorKey) -> Letter {
+get_Letter_from_MajorKey :: proc(key: MajorKey) -> Letter {
     letter: Letter // defaults to `_F`
 
     switch key {
