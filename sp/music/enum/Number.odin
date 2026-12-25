@@ -1,6 +1,6 @@
-package sp__music
+package sp__music__enum
 
-e_Number :: enum u8 {
+Number :: enum u8 {
     _1,
     _2,
     _3,

@@ -1,5 +1,7 @@
 package sp__music
 
+import music_enum "enum"
+
 @(private)
 get_letter_from :: proc {
     get_letter_from_major_key,
@@ -7,7 +9,7 @@ get_letter_from :: proc {
 }
 
 @(private="file")
-get_letter_from_major_key :: proc(key: e_MajorKey) -> (letter: e_Letter) {
+get_letter_from_major_key :: proc(key: music_enum.MajorKey) -> (letter: music_enum.Letter) {
     switch key {
         case ._F: fallthrough
         case ._Fs:
@@ -37,7 +39,7 @@ get_letter_from_major_key :: proc(key: e_MajorKey) -> (letter: e_Letter) {
 }
 
 @(private="file")
-get_letter_from_minor_key :: proc(key: e_MinorKey) -> (letter: e_Letter) {
+get_letter_from_minor_key :: proc(key: music_enum.MinorKey) -> (letter: music_enum.Letter) {
     switch key {
         case ._F: fallthrough
         case ._Fs:

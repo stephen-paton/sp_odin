@@ -1,5 +1,8 @@
 package sp__music
 
+import music_distinct "distinct"
+import music_enum "enum"
+
 @(private)
 get_accidental_from :: proc {
     get_accidental_from_major_key,
@@ -7,7 +10,7 @@ get_accidental_from :: proc {
 }
 
 @(private="file")
-get_accidental_from_major_key :: proc(key: e_MajorKey) -> (accidental: d_Accidental) {
+get_accidental_from_major_key :: proc(key: music_enum.MajorKey) -> (accidental: music_distinct.Accidental) {
     switch key {
         case ._C: fallthrough
         case ._G: fallthrough
@@ -19,21 +22,21 @@ get_accidental_from_major_key :: proc(key: e_MajorKey) -> (accidental: d_Acciden
             // defaults to `n` so nothing needs set here
         case ._Fs: fallthrough
         case ._Cs:
-            accidental = d_Accidental__s
+            accidental = music_distinct.Accidental__s
         case ._Cb: fallthrough
         case ._Gb: fallthrough
         case ._Db: fallthrough
         case ._Ab: fallthrough
         case ._Eb: fallthrough
         case ._Bb:
-            accidental = d_Accidental__b
+            accidental = music_distinct.Accidental__b
     }
 
     return
 }
 
 @(private="file")
-get_accidental_from_minor_key :: proc(key: e_MinorKey) -> (accidental: d_Accidental) {
+get_accidental_from_minor_key :: proc(key: music_enum.MinorKey) -> (accidental: music_distinct.Accidental) {
     switch key {
         case ._A: fallthrough
         case ._E: fallthrough
@@ -48,11 +51,11 @@ get_accidental_from_minor_key :: proc(key: e_MinorKey) -> (accidental: d_Acciden
         case ._Gs: fallthrough
         case ._Ds: fallthrough
         case ._As:
-            accidental = d_Accidental__s
+            accidental = music_distinct.Accidental__s
         case ._Ab: fallthrough
         case ._Eb: fallthrough
         case ._Bb:
-            accidental = d_Accidental__b
+            accidental = music_distinct.Accidental__b
     }
 
     return

@@ -1,6 +1,6 @@
-package sp__music
+package sp__music__enum
 
-e_ScaleDegree :: enum u8 {
+ScaleDegree :: enum u8 {
     _1,
     _2b,
     _2,

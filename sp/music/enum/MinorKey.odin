@@ -1,6 +1,6 @@
-package sp__music
+package sp__music__enum
 
-e_MinorKey :: enum u8 {
+MinorKey :: enum u8 {
     _A,
     _E,
     _B,
