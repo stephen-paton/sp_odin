@@ -1,6 +1,6 @@
 package sp__music__distinct
 
-Accidental :: i8
+Accidental :: distinct i8
 
 Accidental__bb  : Accidental : -2
 Accidental__b   : Accidental : -1
