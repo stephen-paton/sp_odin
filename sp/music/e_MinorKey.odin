@@ -1,19 +1,19 @@
 package sp__music
 
-MajorKey :: enum u8 {
-    _C,
-    _G,
-    _D,
+e_MinorKey :: enum u8 {
     _A,
     _E,
     _B,
     _Fs,
     _Cs,
-    _Cb,
-    _Gb,
-    _Db,
+    _Gs,
+    _Ds,
+    _As,
     _Ab,
     _Eb,
     _Bb,
     _F,
+    _C,
+    _G,
+    _D,
 }

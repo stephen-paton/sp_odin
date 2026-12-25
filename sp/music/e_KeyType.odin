@@ -1,6 +1,6 @@
 package sp__music
 
-KeyType :: enum u8 {
+e_KeyType :: enum u8 {
     _M,
     _m,
 }
